@@ -29,6 +29,9 @@ const LandingFooter = () => (
           <Link href="/terms" className={FOOTER_LINK}>
             Terms
           </Link>
+          <Link href="/support" className={FOOTER_LINK}>
+            Contact
+          </Link>
         </nav>
         <p className="mt-2">&copy; {new Date().getFullYear()} SnackBunny</p>
         <p className="mt-1">Not a medical or weight-loss tool.</p>
